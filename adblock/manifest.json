@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "YouTube 광고 차단 (개인용)",
+  "name": "YouTube 광고 차단",
   "version": "1.0.0",
   "description": "유튜브와 유튜브 뮤직에서 광고를 막고, 영상 광고가 나오면 바로 넘깁니다.",
   "icons": {
