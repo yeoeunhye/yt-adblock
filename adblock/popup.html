@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <title>유튜브 시간 설정</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <p id="tab-title" hidden></p>
+  <p id="notice" role="alert" hidden></p>
+
+  <form id="stop">
+    <h1>정지 예약</h1>
+    <div class="row">
+      <div class="time">
+        <label><input id="stop-hours" type="number" min="0" max="23" value="0" required> 시간</label>
+        <label><input id="stop-minutes" type="number" min="0" max="59" value="30" required> 분 뒤</label>
+      </div>
+      <button type="submit">시작</button>
+      <button type="button" class="cancel">취소</button>
+    </div>
+    <p class="left"></p>
+  </form>
+
+  <form id="play">
+    <h1>재생 예약</h1>
+    <div class="row">
+      <div class="time">
+        <label><input id="play-at" type="time" value="07:00" aria-label="재생할 시각" required> 에</label>
+      </div>
+      <button type="submit">시작</button>
+      <button type="button" class="cancel">취소</button>
+    </div>
+    <p class="left"></p>
+  </form>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

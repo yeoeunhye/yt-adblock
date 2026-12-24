@@ -1,0 +1,67 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #1f1f1f);
+  --text: light-dark(#1c1c1c, #f1f1f1);
+  --muted: light-dark(#666666, #aaaaaa);
+  --line: light-dark(#dddddd, #444444);
+  --red: #d32027;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  width: 320px;
+  margin: 0;
+  padding: 0 16px;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+  word-break: keep-all;
+}
+
+form { padding: 16px 0; }
+form + form { border-top: 1px solid var(--line); }
+
+h1 { margin: 0 0 8px; font-size: 14px; font-weight: 600; }
+
+.row { display: flex; align-items: center; gap: 6px; }
+.time { display: flex; gap: 8px; flex: 1; white-space: nowrap; }
+
+input, button {
+  height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+}
+input { padding: 0 6px; }
+input[type="number"] { width: 46px; }
+
+button { padding: 0 11px; white-space: nowrap; cursor: pointer; }
+button[type="submit"] { border-color: var(--red); background: var(--red); color: #ffffff; }
+input:disabled, button:disabled { opacity: 0.4; cursor: default; }
+:focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+
+.left {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.active .left { color: var(--text); font-weight: 600; }
+
+#tab-title {
+  margin: 16px 0 0;
+  overflow: hidden;
+  color: var(--muted);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#notice {
+  margin: 16px 0 0;
+  padding: 8px 10px;
+  border: 1px solid var(--red);
+  border-radius: 6px;
+  font-size: 13px;
+}

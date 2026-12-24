@@ -8,7 +8,15 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
-  "permissions": ["declarativeNetRequest"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "유튜브 시간 설정"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": ["declarativeNetRequest", "alarms"],
   "declarative_net_request": {
     "rule_resources": [
       { "id": "ad_rules", "enabled": true, "path": "rules.json" }
@@ -26,6 +34,12 @@
       "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*", "https://music.youtube.com/*"],
       "js": ["content.js"],
       "css": ["content.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    },
+    {
+      "matches": ["https://www.youtube.com/*", "https://m.youtube.com/*", "https://music.youtube.com/*"],
+      "js": ["timer-content.js"],
       "run_at": "document_start",
       "all_frames": false
     }
