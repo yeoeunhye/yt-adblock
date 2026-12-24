@@ -1,0 +1,40 @@
+/* content.css — 화면에 보이는 광고 영역 숨기기 */
+
+/* 홈·검색·추천 목록에 섞인 광고 */
+ytd-ad-slot-renderer,
+ytd-in-feed-ad-layout-renderer,
+ytd-display-ad-renderer,
+ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer,
+ytd-search-pyv-renderer,
+ytd-rich-item-renderer:has(ytd-ad-slot-renderer),
+ytd-rich-section-renderer:has(ytd-statement-banner-renderer),
+ytd-statement-banner-renderer,
+ytd-banner-promo-renderer,
+#masthead-ad,
+
+/* 영상 옆·아래 광고 */
+#player-ads,
+ytd-player-legacy-desktop-watch-ads-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+ytd-merch-shelf-renderer,
+ytd-companion-slot-renderer,
+
+/* 영상 위에 뜨는 배너 광고 */
+.ytp-ad-overlay-container,
+.ytp-ad-overlay-slot,
+.ytp-ad-image-overlay,
+
+/* 프리미엄 가입 권유 팝업 */
+ytd-mealbar-promo-renderer,
+tp-yt-paper-dialog:has(ytd-mealbar-promo-renderer),
+
+/* 광고 차단 경고창 */
+tp-yt-paper-dialog:has(ytd-enforcement-message-view-model),
+ytd-enforcement-message-view-model,
+
+/* 유튜브 뮤직 */
+ytmusic-mealbar-promo-renderer,
+ytmusic-statement-banner-renderer {
+  display: none !important;
+}
